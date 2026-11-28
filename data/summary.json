@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-11-27T16:21:33Z",
+  "generated_at": "2026-11-28T15:14:43Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 4616248485.0,
+    "current": 4552933960.0,
     "rank": 3,
     "change_pct": {
-      "30": -18.917705890230575,
-      "90": -20.906144868618863,
-      "365": -49.762523083597685
+      "30": -20.049438758604165,
+      "90": -22.541105965525716,
+      "365": -49.42447240117616
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 12607974345.69,
+    "current": 13303988283.79,
     "change_pct": {
-      "30": -15.014013582099722,
-      "90": -16.050074215570863,
-      "365": -9.313032290539056
+      "30": -9.662480457248982,
+      "90": -10.688326190520305,
+      "365": -6.343861792957423
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 72.0,
-    "market_cap": 42639027031,
+    "price": 70.58,
+    "market_cap": 41813522362,
     "change_pct": {
-      "24h": 1.47351,
-      "7d": 1.5851,
-      "30d": -28.4994,
-      "1y": -48.9937
+      "24h": -1.10089,
+      "7d": -0.3003,
+      "30d": -29.9,
+      "1y": -50.4777
     }
   },
   "protocols": {
@@ -39,53 +39,53 @@
       "Bitget",
       "Jupiter Lend",
       "Raydium AMM",
-      "Binance Staked SOL",
       "Bybit",
+      "Binance Staked SOL",
       "Jito Liquid Staking",
       "OKX"
     ],
     "top_gainers_7d": [
       {
         "name": "KuCoin",
-        "change_7d": 16.165560009257845
+        "change_7d": 15.718750829099633
       },
       {
         "name": "Bitget",
-        "change_7d": 8.12775937705932
+        "change_7d": 8.35342440148716
       },
       {
-        "name": "Phantom SOL",
-        "change_7d": 4.969370500838366
+        "name": "PumpSwap",
+        "change_7d": 5.245782272421778
+      },
+      {
+        "name": "Sentora Curator",
+        "change_7d": 4.920082615899119
       },
       {
         "name": "Jupiter Staked SOL",
-        "change_7d": 4.202906166751603
-      },
-      {
-        "name": "Jito Liquid Staking",
-        "change_7d": 3.2031445342876737
+        "change_7d": 4.446560085201142
       }
     ],
     "top_losers_7d": [
       {
-        "name": "MEXC",
-        "change_7d": -9.770864541112928
-      },
-      {
-        "name": "Steakhouse Financial",
-        "change_7d": -9.348018723380463
-      },
-      {
         "name": "Drift Staked SOL",
-        "change_7d": -9.10382630280587
+        "change_7d": -11.987647978122396
       },
       {
-        "name": "Loopscale Lending",
-        "change_7d": -8.370282424307717
+        "name": "MEXC",
+        "change_7d": -7.0819926649841705
+      },
+      {
+        "name": "Bybit Staked SOL",
+        "change_7d": -5.735151320896364
+      },
+      {
+        "name": "Marinade Native",
+        "change_7d": -5.431466493588161
       },
       {
         "name": "Orca DEX",
-        "change_7d": -6.626096632256591
+        "change_7d": -4.43848735744875
       }
     ]
   }
