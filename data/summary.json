@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-11-29T15:17:15Z",
+  "generated_at": "2026-11-30T18:43:52Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 4552151942.0,
-    "rank": 3,
+    "current": 4563386818.0,
+    "rank": 2,
     "change_pct": {
-      "30": -14.808945937375736,
-      "90": -20.898927087173192,
-      "365": -48.01776535752615
+      "30": -16.28359017617898,
+      "90": -23.32803727650046,
+      "365": -48.12034814967189
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 13124113277.22,
+    "current": 12801308870.48,
     "change_pct": {
-      "30": -9.796645580837211,
-      "90": -11.935058648443796,
-      "365": -8.997910219948166
+      "30": -12.380381782869788,
+      "90": -13.504579827128508,
+      "365": -11.594760997635795
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 71.92,
-    "market_cap": 42609750871,
+    "price": 70.59,
+    "market_cap": 41820370495,
     "change_pct": {
-      "24h": 1.88186,
-      "7d": 2.7381,
-      "30d": -24.3082,
-      "1y": -47.4794
+      "24h": -2.53141,
+      "7d": -4.7772,
+      "30d": -25.9761,
+      "1y": -49.1346
     }
   },
   "protocols": {
-    "count_on_solana": 479,
+    "count_on_solana": 478,
     "top10_names": [
       "Binance CEX",
       "Sanctum Validator LSTs",
@@ -47,45 +47,45 @@
     "top_gainers_7d": [
       {
         "name": "KuCoin",
-        "change_7d": 15.735934861605202
-      },
-      {
-        "name": "Jupiter Staked SOL",
-        "change_7d": 5.215025910574894
+        "change_7d": 12.584463941046835
       },
       {
         "name": "Bitget",
-        "change_7d": 4.785028216341928
-      },
-      {
-        "name": "Phantom SOL",
-        "change_7d": 4.217678090395481
+        "change_7d": 2.64631749684645
       },
       {
         "name": "Sentora Curator",
-        "change_7d": 3.9971358118958307
+        "change_7d": 1.73148953804332
+      },
+      {
+        "name": "Gate",
+        "change_7d": 1.4068702672673794
+      },
+      {
+        "name": "OnRe",
+        "change_7d": 0.9836333806399296
       }
     ],
     "top_losers_7d": [
       {
         "name": "Drift Staked SOL",
-        "change_7d": -9.842733540395201
-      },
-      {
-        "name": "Orca DEX",
-        "change_7d": -7.487367247543915
-      },
-      {
-        "name": "MEXC",
-        "change_7d": -6.2310129148165885
+        "change_7d": -16.362744515035928
       },
       {
         "name": "Bybit Staked SOL",
-        "change_7d": -4.379227859717034
+        "change_7d": -15.29219534973609
       },
       {
-        "name": "Steakhouse Financial",
-        "change_7d": -4.043962560845941
+        "name": "Marinade Native",
+        "change_7d": -12.013860781407601
+      },
+      {
+        "name": "Bitstamp",
+        "change_7d": -11.034010442747928
+      },
+      {
+        "name": "Sanctum Validator LSTs",
+        "change_7d": -9.365651601802668
       }
     ]
   }
