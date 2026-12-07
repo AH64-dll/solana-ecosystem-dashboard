@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-06T15:24:43Z",
+  "generated_at": "2026-12-07T18:47:44Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 4099827322.0,
+    "current": 4136063554.0,
     "rank": 2,
     "change_pct": {
-      "30": -22.060322618272355,
-      "90": -31.211287068342376,
-      "365": -53.274813852451985
+      "30": -20.85260676218132,
+      "90": -29.647684526920358,
+      "365": -51.24206032726446
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 12237334714.79,
+    "current": 12355939408.54,
     "change_pct": {
-      "30": -14.912678969647573,
-      "90": -21.135534993424173,
-      "365": -20.95458960763996
+      "30": -14.382530749833073,
+      "90": -20.139219276581912,
+      "365": -20.265737440364887
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 61.59,
-    "market_cap": 36525853701,
+    "price": 60.36,
+    "market_cap": 35847817170,
     "change_pct": {
-      "24h": 11.45011,
-      "7d": -14.7923,
-      "30d": -32.4394,
-      "1y": -54.1276
+      "24h": -1.81853,
+      "7d": -15.1119,
+      "30d": -32.7779,
+      "1y": -54.2336
     }
   },
   "protocols": {
@@ -38,54 +38,54 @@
       "Kamino Lend",
       "Jupiter Lend",
       "Sanctum Validator LSTs",
+      "OKX",
       "Bybit",
       "Raydium AMM",
       "Jito Liquid Staking",
-      "OKX",
       "Binance Staked SOL"
     ],
     "top_gainers_7d": [
       {
         "name": "Huma",
-        "change_7d": 1.6217500988966407
+        "change_7d": 2.397826199444353
+      },
+      {
+        "name": "Unit",
+        "change_7d": -0.3877041232762366
       },
       {
         "name": "Meteora DLMM",
-        "change_7d": -2.22109591510835
+        "change_7d": -1.0850365982111754
       },
       {
         "name": "CCIP",
-        "change_7d": -4.609490270506058
+        "change_7d": -3.1896086237514254
       },
       {
         "name": "Backpack",
-        "change_7d": -5.924220156960217
-      },
-      {
-        "name": "Jupiter Lend",
-        "change_7d": -6.533928877814205
+        "change_7d": -5.249918926443854
       }
     ],
     "top_losers_7d": [
       {
         "name": "Forward Industries SOL",
-        "change_7d": -78.9711929025493
+        "change_7d": -78.72315085894445
       },
       {
         "name": "Sanctum Validator LSTs",
-        "change_7d": -32.70570373577716
-      },
-      {
-        "name": "Jupiter Staked SOL",
-        "change_7d": -24.638551464857045
+        "change_7d": -33.93332502846556
       },
       {
         "name": "Binance Staked SOL",
-        "change_7d": -22.990417223715127
+        "change_7d": -26.227104208710912
       },
       {
-        "name": "Bybit Staked SOL",
-        "change_7d": -22.91994416017198
+        "name": "Drift Staked SOL",
+        "change_7d": -26.155447665586934
+      },
+      {
+        "name": "Jupiter Staked SOL",
+        "change_7d": -23.95971650672209
       }
     ]
   }
