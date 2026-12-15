@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-13T21:04:18Z",
+  "generated_at": "2026-12-15T00:58:33Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 4016868102.0,
+    "current": 3932975527.0,
     "rank": 2,
     "change_pct": {
-      "30": -20.449801509014073,
-      "90": -31.220657342189917,
-      "365": -53.96283255326707
+      "30": -15.827732810117489,
+      "90": -31.361596022700684,
+      "365": -54.52715837181681
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 13249814984.73,
+    "current": 13262932162.93,
     "change_pct": {
-      "30": -7.31174913138627,
-      "90": -12.351398713092168,
-      "365": -18.630773965637154
+      "30": -6.223358059365432,
+      "90": -12.467447252737008,
+      "365": -16.309897976876627
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 57.96,
-    "market_cap": 34447708794,
+    "price": 55.78,
+    "market_cap": 33156389992,
     "change_pct": {
-      "24h": 0.75459,
-      "7d": -6.3272,
-      "30d": -27.6839,
-      "1y": -56.3398
+      "24h": -3.08834,
+      "7d": -5.6732,
+      "30d": -19.1801,
+      "1y": -57.1164
     }
   },
   "protocols": {
-    "count_on_solana": 499,
+    "count_on_solana": 500,
     "top10_names": [
       "Binance CEX",
       "Bitget",
-      "Kamino Lend",
       "Jupiter Lend",
+      "Kamino Lend",
       "Sanctum Validator LSTs",
       "OKX",
       "Bybit",
@@ -46,46 +46,46 @@
     ],
     "top_gainers_7d": [
       {
-        "name": "BingX",
-        "change_7d": 81.78496452288812
-      },
-      {
-        "name": "Binance CEX",
-        "change_7d": 20.211624765056982
+        "name": "MEXC",
+        "change_7d": 4.455403385763418
       },
       {
         "name": "Gate",
-        "change_7d": 7.565161943844316
-      },
-      {
-        "name": "MEXC",
-        "change_7d": 5.9348170794260255
+        "change_7d": 3.534939912552204
       },
       {
         "name": "Huma",
-        "change_7d": 5.66954808857254
+        "change_7d": 3.4687508415962327
+      },
+      {
+        "name": "Jupiter Lend",
+        "change_7d": 1.6378026393190908
+      },
+      {
+        "name": "CCIP",
+        "change_7d": 0.4697033616467081
       }
     ],
     "top_losers_7d": [
       {
         "name": "Drift Staked SOL",
-        "change_7d": -20.67903001091652
-      },
-      {
-        "name": "Sanctum Validator LSTs",
-        "change_7d": -12.352437619057042
-      },
-      {
-        "name": "Binance Staked SOL",
-        "change_7d": -11.199025572165453
+        "change_7d": -24.966267579919403
       },
       {
         "name": "Kamino Lend",
-        "change_7d": -10.362289636533035
+        "change_7d": -12.35133432775929
+      },
+      {
+        "name": "Sanctum Validator LSTs",
+        "change_7d": -12.262397312388103
       },
       {
         "name": "Marinade Native",
-        "change_7d": -10.042476337808154
+        "change_7d": -10.211246951027277
+      },
+      {
+        "name": "Binance Staked SOL",
+        "change_7d": -8.541830575573258
       }
     ]
   }
