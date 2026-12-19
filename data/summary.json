@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-18T12:14:01Z",
+  "generated_at": "2026-12-19T11:40:31Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 3868936330.0,
+    "current": 4068983514.0,
     "rank": 2,
     "change_pct": {
-      "30": -20.17776945498412,
-      "90": -38.6669619717949,
-      "365": -54.390981241955814
+      "30": -14.542688376209098,
+      "90": -34.147965721755575,
+      "365": -50.79867022406934
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 12998929523.18,
+    "current": 12873144610.29,
     "change_pct": {
-      "30": -6.387851018686453,
-      "90": -11.188611586348859,
-      "365": -17.85931790802331
+      "30": -0.7542196434486628,
+      "90": -11.64582476155149,
+      "365": -18.38075579412341
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 55.3,
-    "market_cap": 32942417186,
+    "price": 60.09,
+    "market_cap": 35796057849,
     "change_pct": {
-      "24h": -3.07884,
-      "7d": -3.6131,
-      "30d": -25.9661,
-      "1y": -55.3625
+      "24h": 8.68722,
+      "7d": 3.75,
+      "30d": -19.5444,
+      "1y": -51.9031
     }
   },
   "protocols": {
-    "count_on_solana": 503,
+    "count_on_solana": 504,
     "top10_names": [
       "Binance CEX",
       "Bitget",
@@ -46,46 +46,46 @@
     ],
     "top_gainers_7d": [
       {
-        "name": "BingX",
-        "change_7d": 83.94448191696853
+        "name": "PumpSwap",
+        "change_7d": 7.659098065869216
       },
       {
-        "name": "CCIP",
-        "change_7d": 2.5220870787626666
-      },
-      {
-        "name": "Huma",
-        "change_7d": 1.8534743781444973
-      },
-      {
-        "name": "OKX",
-        "change_7d": 0.3629803442255479
+        "name": "DFDV Staked SOL",
+        "change_7d": 6.708866752117842
       },
       {
         "name": "Jupiter Perpetual Exchange",
-        "change_7d": 0.34653634239640496
+        "change_7d": 6.57593250470039
+      },
+      {
+        "name": "Bitstamp",
+        "change_7d": 6.4506377930552645
+      },
+      {
+        "name": "Jupiter Staked SOL",
+        "change_7d": 5.542185726077349
       }
     ],
     "top_losers_7d": [
       {
         "name": "Drift Staked SOL",
-        "change_7d": -16.75757024170491
-      },
-      {
-        "name": "PumpSwap",
-        "change_7d": -10.445729882287182
+        "change_7d": -9.933451139342225
       },
       {
         "name": "KuCoin",
-        "change_7d": -9.715106213069092
+        "change_7d": -9.170594437109216
       },
       {
-        "name": "Jito Liquid Staking",
-        "change_7d": -7.201197004676999
+        "name": "Kamino Lend",
+        "change_7d": -4.079395789350315
       },
       {
-        "name": "Binance Staked SOL",
-        "change_7d": -7.012403581491185
+        "name": "Bitfinex",
+        "change_7d": -3.4171440407138647
+      },
+      {
+        "name": "Orca DEX",
+        "change_7d": -2.7325928080131803
       }
     ]
   }
