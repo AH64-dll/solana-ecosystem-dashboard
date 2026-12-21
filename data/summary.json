@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-20T11:48:04Z",
+  "generated_at": "2026-12-21T14:36:18Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 4045909993.0,
+    "current": 3966130912.0,
     "rank": 2,
     "change_pct": {
-      "30": -14.996707613314053,
-      "90": -34.82832908538015,
-      "365": -52.110209865997895
+      "30": -13.747550755408486,
+      "90": -38.60736590011463,
+      "365": -53.32880622948076
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 12872804194.26,
+    "current": 12749648153.32,
     "change_pct": {
-      "30": -3.7116503691936065,
-      "90": -12.227387405023542,
-      "365": -15.796091857754952
+      "30": -3.2379252675661836,
+      "90": -15.17841286652343,
+      "365": -16.457093809017465
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 59.86,
-    "market_cap": 35668356643,
+    "price": 57.5,
+    "market_cap": 34265697839,
     "change_pct": {
-      "24h": -0.62957,
-      "7d": 2.8121,
-      "30d": -17.1636,
-      "1y": -52.7772
+      "24h": -4.38028,
+      "7d": 0.908,
+      "30d": -16.5573,
+      "1y": -54.0133
     }
   },
   "protocols": {
@@ -38,8 +38,8 @@
       "Jupiter Lend",
       "Kamino Lend",
       "Sanctum Validator LSTs",
-      "Raydium AMM",
       "Bybit",
+      "Raydium AMM",
       "OKX",
       "Jito Liquid Staking",
       "Jupiter Perpetual Exchange"
@@ -47,45 +47,45 @@
     "top_gainers_7d": [
       {
         "name": "DFDV Staked SOL",
-        "change_7d": 6.121773857165465
+        "change_7d": 3.926414239095095
       },
       {
         "name": "Jupiter Perpetual Exchange",
-        "change_7d": 5.176779802860665
+        "change_7d": 3.1029264072646896
       },
       {
-        "name": "Bitstamp",
-        "change_7d": 4.612545495060786
-      },
-      {
-        "name": "Jupiter Staked SOL",
-        "change_7d": 4.277225418944468
+        "name": "CCIP",
+        "change_7d": 2.4668494202174145
       },
       {
         "name": "Marinade Native",
-        "change_7d": 4.14979876020422
+        "change_7d": 2.182975002770121
+      },
+      {
+        "name": "Jupiter Staked SOL",
+        "change_7d": 2.0374165832989064
       }
     ],
     "top_losers_7d": [
       {
         "name": "KuCoin",
-        "change_7d": -12.32402883302855
-      },
-      {
-        "name": "Drift Staked SOL",
-        "change_7d": -10.976317111577217
+        "change_7d": -13.479496403716922
       },
       {
         "name": "Bitget",
-        "change_7d": -6.408885640880257
-      },
-      {
-        "name": "Bitfinex",
-        "change_7d": -5.8286107021971105
+        "change_7d": -9.371083573266034
       },
       {
         "name": "Gate",
-        "change_7d": -4.597201113372947
+        "change_7d": -8.259680599182033
+      },
+      {
+        "name": "Bitfinex",
+        "change_7d": -5.720344757045552
+      },
+      {
+        "name": "Orca DEX",
+        "change_7d": -4.409646641045342
       }
     ]
   }
