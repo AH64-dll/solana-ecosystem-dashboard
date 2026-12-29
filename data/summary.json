@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-28T15:53:18Z",
+  "generated_at": "2026-12-29T14:43:50Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 4021677620.0,
+    "current": 4065026825.0,
     "rank": 3,
     "change_pct": {
-      "30": -13.712747946311154,
-      "90": -37.72455421290848,
-      "365": -51.03121707647742
+      "30": -11.519658906091273,
+      "90": -37.668841315703524,
+      "365": -51.27383994971372
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 12626173702.2,
+    "current": 12699084844.73,
     "change_pct": {
-      "30": -5.099892804836096,
-      "90": -18.29805390588198,
-      "365": -17.487119177221953
+      "30": -3.233869652830939,
+      "90": -16.892013894945695,
+      "365": -17.20571088798
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 58.88,
-    "market_cap": 35137377545,
+    "price": 59.73,
+    "market_cap": 35650315674,
     "change_pct": {
-      "24h": -2.97856,
-      "7d": 2.1056,
-      "30d": -16.0379,
-      "1y": -52.6676
+      "24h": 1.33093,
+      "7d": 3.9145,
+      "30d": -15.7069,
+      "1y": -51.8347
     }
   },
   "protocols": {
-    "count_on_solana": 513,
+    "count_on_solana": 514,
     "top10_names": [
       "Binance CEX",
       "Bitget",
       "Jupiter Lend",
       "Kamino Lend",
-      "Sanctum Validator LSTs",
       "Bybit",
+      "Sanctum Validator LSTs",
       "Raydium AMM",
       "OKX",
       "Jito Liquid Staking",
@@ -47,45 +47,45 @@
     "top_gainers_7d": [
       {
         "name": "Marinade Select",
-        "change_7d": 58.240374704920356
+        "change_7d": 61.56057942100719
       },
       {
         "name": "Huma",
-        "change_7d": 13.392267751809499
+        "change_7d": 12.904305009645299
       },
       {
         "name": "Unit",
-        "change_7d": 9.786357769445658
+        "change_7d": 10.125759306135677
       },
       {
         "name": "Bybit Staked SOL",
-        "change_7d": 6.063475374833402
+        "change_7d": 7.72999313685952
       },
       {
-        "name": "DFDV Staked SOL",
-        "change_7d": 5.459194600205535
+        "name": "PumpSwap",
+        "change_7d": 7.470056101092879
       }
     ],
     "top_losers_7d": [
       {
         "name": "Drift Staked SOL",
-        "change_7d": -21.77922450396443
+        "change_7d": -14.40315953260523
       },
       {
         "name": "KuCoin",
-        "change_7d": -2.564191548620869
-      },
-      {
-        "name": "Kamino Lend",
-        "change_7d": -0.451679398340616
+        "change_7d": -1.2632070620015838
       },
       {
         "name": "MEXC",
-        "change_7d": -0.17341607334550702
+        "change_7d": -0.14549267597394078
       },
       {
-        "name": "Gate",
-        "change_7d": -0.031162006737218917
+        "name": "Kamino Lend",
+        "change_7d": -0.10794311419357427
+      },
+      {
+        "name": "Solstice",
+        "change_7d": 0.03154611068345048
       }
     ]
   }
