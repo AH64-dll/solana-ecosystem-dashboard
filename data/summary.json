@@ -1,91 +1,91 @@
 {
-  "generated_at": "2026-12-31T14:04:07Z",
+  "generated_at": "2027-01-01T14:42:38Z",
   "stale_datasets": [],
   "tvl": {
-    "current": 3916003754.0,
-    "rank": 4,
+    "current": 4103017082.0,
+    "rank": 3,
     "change_pct": {
-      "30": -16.451696141058385,
-      "90": -39.85062328873248,
-      "365": -50.14020376641757
+      "30": -12.744949336425975,
+      "90": -37.288944319919224,
+      "365": -49.45158771908736
     },
     "ath": 13186533168.0
   },
   "stablecoins": {
-    "current": 12584433928.87,
+    "current": 12665675233.28,
     "change_pct": {
-      "30": -0.08678013556285857,
-      "90": -18.132713000035146,
-      "365": -14.427709288813809
+      "30": -0.7859105785530723,
+      "90": -19.53276115535875,
+      "365": -11.121653697526417
     },
     "ath": 16283570129.0
   },
   "sol": {
-    "price": 62.66,
-    "market_cap": 37407792938,
+    "price": 60.35,
+    "market_cap": 36028831665,
     "change_pct": {
-      "24h": 3.81499,
-      "7d": 3.3789,
-      "30d": -15.1932,
-      "1y": -50.2969
+      "24h": -3.34899,
+      "7d": -2.0689,
+      "30d": -15.6988,
+      "1y": -51.1408
     }
   },
   "protocols": {
-    "count_on_solana": 517,
+    "count_on_solana": 518,
     "top10_names": [
       "Binance CEX",
       "Bitget",
+      "Jupiter Lend",
       "Kamino Lend",
       "Sanctum Validator LSTs",
-      "Jupiter Lend",
       "Bybit",
       "Raydium AMM",
-      "OKX",
       "Jito Liquid Staking",
+      "OKX",
       "Jupiter Perpetual Exchange"
     ],
     "top_gainers_7d": [
       {
         "name": "Unit",
-        "change_7d": 10.767305515358188
+        "change_7d": 5.313410722560221
+      },
+      {
+        "name": "Jupiter Lend",
+        "change_7d": 2.28924534725941
       },
       {
         "name": "Bybit Staked SOL",
-        "change_7d": 5.862990451226196
+        "change_7d": 1.8770937993637347
       },
       {
         "name": "Orca DEX",
-        "change_7d": 4.2616477721940385
+        "change_7d": 1.7380803194154453
       },
       {
         "name": "BingX",
-        "change_7d": 4.108602855533576
-      },
-      {
-        "name": "Binance Staked SOL",
-        "change_7d": 3.961043460786783
+        "change_7d": 1.6551964217236304
       }
     ],
     "top_losers_7d": [
       {
-        "name": "Jupiter Lend",
-        "change_7d": -18.716801099973267
-      },
-      {
-        "name": "Drift Staked SOL",
-        "change_7d": -15.663508627140871
-      },
-      {
-        "name": "BlazeStake",
-        "change_7d": -4.440523266608338
-      },
-      {
         "name": "KuCoin",
-        "change_7d": -2.4592498183472316
+        "change_7d": -5.008058285967991
       },
       {
         "name": "Bybit",
-        "change_7d": -2.303895418621252
+        "change_7d": -4.140406827554031
+      },
+      {
+        "name": "PumpSwap",
+        "change_7d": -3.5524608524646197
+      },
+      {
+        "name": "Gate",
+        "change_7d": -3.475430744785413
+      },
+      {
+        "name": "Bitget",
+        "change_7d": -3.38195636162213
       }
     ]
   }
